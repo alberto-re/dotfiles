@@ -1,5 +1,6 @@
 theme = TokyoNight Moon
 font-family = JetBrains Mono
+font-feature = -calt
 font-size = 16
 term = xterm-256color
 window-width = 100
