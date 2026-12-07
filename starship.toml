@@ -3,6 +3,7 @@
 format = """
 $username\
 $directory\
+$git_branch\
 $character"""
 
 command_timeout = 2000
